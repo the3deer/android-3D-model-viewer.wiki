@@ -29,28 +29,16 @@ The application has 2 modules:
 * app:  the 3d model viewer (android app module)
 
 
-Engine
-======
+Features
+========
+* Surface Smoothing
 
-The engine is an android library module and has the following packages:
 
-* animation:  animation engine
-* collision:  collision detection engine
-* drawer:  OpenGL renderer
-* model:  3D objects
-* services:  3D file loader
+Index
+=====
 
-App
-===
-
-The app is an android application that serves as demo.  It has the following packages:
-
-* controller:  touch controller to move the camera
-* demo:  scene implementation
-* view:
-  * DemoActivity:  loads the ExampleSceneLoader with many different models
-  * MenuActivity:  application menu (load, about, exit, etc)
-  * ModelActivity:  activity to show 3d model
-  * ModelRenderer:  Android OpenGL renderer used by OpenGL view
-  * ModelSurfaceView: Android OpenGL view that uses OpenGL renderer
-* MainActivity:  application entry point
+* [3D Basics](https://github.com/the3deers/android-3D-model-viewer/wiki/3D-basics)
+* [App](https://github.com/the3deers/android-3D-model-viewer/wiki/App)
+* [Engine](https://github.com/the3deers/android-3D-model-viewer/wiki/Engine)
+* [Camera](https://github.com/the3deers/android-3D-model-viewer/wiki/Camera)
+* [Collision-Detection](https://github.com/the3deers/android-3D-model-viewer/wiki/Collision-Detection)
